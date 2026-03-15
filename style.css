@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  transition: all 0.5s ease;
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+
+@media (min-width: 1120px) {
+  .container {
+    width: 850px;
+  }
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+nav h3 {
+  font-size: 24px;
+}
+nav .modeBtn {
+  font-size: 28px;
+  cursor: pointer;
+}
+nav .box {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+nav .exportBtn {
+  background-color: rgb(50, 167, 231);
+  border: none;
+  border-radius: 10px;
+  padding: 5px 10px;
+  color: white;
+}
+
+.dark-mode {
+  background-color: #335;
+  color: #fff;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  gap: 20px;
+  color: white;
+  margin-bottom: 20px;
+}
+.card {
+  flex: 1 1 250px;
+  padding: 20px;
+  border-radius: 8px;
+}
+.balance {
+  background-color: rgb(61, 189, 61);
+}
+.income {
+  background-color: rgb(50, 167, 231);
+}
+.expenses {
+  background-color: rgb(222, 50, 50);
+}
+.card h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.card p {
+  font-size: 20px;
+}
+
+.transactionArea h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.transactionArea label {
+  display: block;
+  margin-bottom: 5px;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+#AddTrans {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  background-color: rgb(11, 136, 226);
+  color: white;
+  font-size: 14px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+#AddTrans:hover {
+  background-color: rgb(7, 105, 175);
+}
+
+table {
+  background-color: white;
+  color: black;
+}
+.tableArea table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.tableArea thead {
+  background-color: rgb(11, 136, 226);
+  color: white;
+}
+.tableArea th {
+  padding: 10px;
+  text-align: left;
+}
+.tableArea td {
+  padding: 10px;
+  border: none;
+  font-weight: bold;
+}
+.inctype {
+  color: rgb(0, 255, 8);
+}
+.exptype {
+  color: rgb(255, 0, 0);
+}
+
+.delete-btn {
+  background-color: red;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  box-shadow: none;
+}
+.delete-btn:hover {
+  background-color: rgb(216, 54, 54);
+}
+.income-text {
+  color: green;
+}
+.expense-text {
+  color: red;
+}
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.filter {
+  padding: 10px 20px;
+  background-color: rgb(11, 136, 226);
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+footer{
+  display: flex;
+  justify-content: center;
+  padding:10px;
+}
